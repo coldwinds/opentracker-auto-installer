@@ -168,7 +168,7 @@ echo ""
 #Installing OpenTracker
 
 LinuxVersion="apt-get"
-LinuxInstall="apt-get install -y libz-dev"
+LinuxInstall="apt-get install -y zlib1g-dev"
 
 if [[ `apt-get 2>&1` =~ command\ not ]]
 then
